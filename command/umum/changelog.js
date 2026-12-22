@@ -50,7 +50,7 @@ module.exports = {
 							`*${index + 1}.* *${cmd.options.noPrefix ? "" : "#"}${cmd.name}*${
 								cmd.alias[0]
 									? "\n" +
-									  cmd.alias
+										cmd.alias
 											.map((a) => (a ? `*▸ ${cmd.options.noPrefix ? "" : "#"}${a}*` : ""))
 											.join("\n")
 									: ""

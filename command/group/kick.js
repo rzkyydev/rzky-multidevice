@@ -12,8 +12,8 @@ module.exports = {
 		let participant = msg.mentions[0]
 			? msg.mentions[0]
 			: msg.quoted
-			? msg.quoted.sender
-			: q.replace(/[^0-9]/g, "") + "@s.whatsapp.net";
+				? msg.quoted.sender
+				: q.replace(/[^0-9]/g, "") + "@s.whatsapp.net";
 		await conn
 			.groupParticipantsUpdate(msg.from, [participant], "remove")
 			.then((res) => msg.reply("Sukses Kick user"))

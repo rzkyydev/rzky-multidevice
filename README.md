@@ -75,10 +75,10 @@ Contoh Command : [`./command/umum/help.js`](https://github.com/Rizky878/rzky-mul
 
 ## Highlights
 
--   [x] Simple Penggunaan,
--   [x] Mudah digunakan,
--   [x] Mudah untuk dirawat/diperbaiki,
--   [x] Dan ringan
+- [x] Simple Penggunaan,
+- [x] Mudah digunakan,
+- [x] Mudah untuk dirawat/diperbaiki,
+- [x] Dan ringan
 
 ## Config
 
@@ -113,8 +113,8 @@ Untuk request atau report bug bisa chat saya disini [Whatsapp](https://wa.me/628
 
 ### Install Ffmpeg
 
--   Untuk pengguna Windows, kamu bisa lihat tutorial disini [WikiHow](https://www.wikihow.com/Install-Ffmpeg-on-Windows)<br />
--   Untuk pengguna Linux, kamu bisa pakai manager paket kamu sendiri. Contohnya;
+- Untuk pengguna Windows, kamu bisa lihat tutorial disini [WikiHow](https://www.wikihow.com/Install-Ffmpeg-on-Windows)<br />
+- Untuk pengguna Linux, kamu bisa pakai manager paket kamu sendiri. Contohnya;
 
 ```bash
 # apt (Ubuntu)
@@ -126,7 +126,7 @@ pacman -S ffmpeg
 
 ### Install libWebP
 
--   Untuk pengguna Windows,
+- Untuk pengguna Windows,
 
 1.  Unduh libWebP untuk Windows dari [sini](https://developers.google.com/speed/webp/download)
 2.  Ekstrak ke C:\
@@ -143,7 +143,7 @@ setx /m PATH "C:\libwebp\bin;%PATH%"
 webpmux -version
 ```
 
--   Untuk pengguna Linux, kamu bisa pakai manager paket kamu. Contohnya;
+- Untuk pengguna Linux, kamu bisa pakai manager paket kamu. Contohnya;
 
 ```bash
 # apt (Ubuntu)
@@ -184,6 +184,6 @@ npm start
 
 # Thanks To
 
--   [`Faiz Bastomi`](https://github.com/FaizBastomi)
--   [`Dehante`](https://github.com/Dehanjing)
--   [`RzkyFdlh`](https://github.com/Rizky878)
+- [`Faiz Bastomi`](https://github.com/FaizBastomi)
+- [`Dehante`](https://github.com/Dehanjing)
+- [`RzkyFdlh`](https://github.com/Rizky878)

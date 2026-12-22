@@ -91,8 +91,8 @@ ${
 								cmd.category == "private"
 									? ""
 									: cmd.use
-									? cmd.use.replace(">", " 」").replace("<", "「 ")
-									: ""
+										? cmd.use.replace(">", " 」").replace("<", "「 ")
+										: ""
 							}`
 					)
 					.join("\n")}\n\n`;

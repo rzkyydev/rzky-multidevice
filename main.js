@@ -158,8 +158,8 @@ const ReadFitur = () => {
 				typeof cmd[k] == "boolean"
 					? (options[k] = cmd[k])
 					: k == "query" || k == "isMedia"
-					? (options[k] = cmd[k])
-					: "";
+						? (options[k] = cmd[k])
+						: "";
 			let cmdObject = {
 				name: cmd.name,
 				alias: cmd.alias,

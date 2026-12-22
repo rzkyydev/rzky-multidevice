@@ -159,7 +159,7 @@ module.exports = handler = async (m, conn, map) => {
 							thumbnail: await conn.getBuffer(config.thumb),
 							sourceUrl: "https://github.com/Rizky878/rzky-multidevice/",
 						},
-				  })
+					})
 				: "";
 			if (
 				typeof content === "object" &&
